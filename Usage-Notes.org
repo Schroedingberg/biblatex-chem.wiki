@@ -6,5 +6,7 @@ Let´s say you like e.g. the /chem-angew/ style. But your university wants to ha
 bibliography.
 You do not need to write all the code again!
 Just use this
-=\usepackage[style = chem-angew,articletitle = true{biblatex}
+#+BEGIN_EXAMPLE
+\usepackage[style = chem-angew,articletitle = true]{biblatex}
+#+END_EXAMPLE
 in your preamble.
