@@ -1,0 +1,10 @@
+* Usage notes
+You will find style options,caveats and tips for the usage of the biblatex-chem styles here.
+/This is far away from complete, please feel free to complain and contribute/
+** Output options
+Let´s say you like e.g. the /chem-angew/ style. But your university wants to have the name of the publications in the
+bibliography.
+You do not need to write all the code again!
+Just use this
+=\usepackage[style = chem-angew,articletitle = true{biblatex}
+in your preamble.
